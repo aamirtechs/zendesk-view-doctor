@@ -1,0 +1,6 @@
+view_id,view_title,view_type,active,owner,groups,conditions,conditions_match,columns,sort_field,ticket_count,last_used_at,created_at,updated_at
+C-201,All open tickets,shared,true,Maya Chen,Support,status=open,all,id;subject;priority,priority,120,2026-12-05,2026-01-10,2026-12-01
+C-202,Billing queue,shared,true,Omar Haddad,Billing,group=Billing;status=open,all,id;subject;priority,created,45,2026-12-04,2026-02-01,2026-11-28
+C-203,My tickets,personal,true,Maya Chen,,assignee=Maya Chen,all,id;subject;priority,created,18,2026-12-05,2026-03-01,2026-12-01
+C-204,Solved this week,shared,true,Maya Chen,Support;Sales,status=solved,all,id;subject;priority,next_sla_breach,60,2026-12-03,2026-04-01,2026-12-01
+C-205,Old new tickets,shared,false,Maya Chen,Support,status=new,all,id;subject;priority,created,0,2025-01-01,2026-01-20,2025-01-01

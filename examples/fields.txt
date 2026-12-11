@@ -1,0 +1,19 @@
+# Fields that currently exist in Zendesk
+status
+priority
+type
+group
+assignee
+requester
+organization
+created
+updated
+solved
+tags
+subject
+brand
+channel
+form
+region
+product_line
+customer_tier

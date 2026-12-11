@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zendesk-view-doctor"
+version = "1.0.0"
+description = "Audit a Zendesk views CSV export for dead, duplicate, impossible, and oversized views"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+zendesk-view-doctor = "zendesk_view_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["zendesk_view_doctor"]

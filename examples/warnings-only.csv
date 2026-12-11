@@ -1,0 +1,4 @@
+view_id,view_title,view_type,active,owner,groups,conditions,conditions_match,columns,sort_field,ticket_count,last_used_at,created_at,updated_at
+W-301,Idle queue,shared,true,Maya Chen,Support,status=open,all,id;subject;priority,created,10,2026-05-01,2026-01-10,2026-05-01
+W-302,Huge queue,shared,true,Maya Chen,Support,status=pending,all,id;subject;priority,created,2500,2026-12-05,2026-02-01,2026-12-01
+W-303,Unsorted queue,shared,true,Maya Chen,Support,type=question,all,id;subject;priority,,5,2026-12-05,2026-03-01,2026-12-01

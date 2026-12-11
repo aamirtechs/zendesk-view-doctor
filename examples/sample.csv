@@ -1,0 +1,35 @@
+view_id,view_title,view_type,active,owner,groups,conditions,conditions_match,columns,sort_field,ticket_count,last_used_at,created_at,updated_at
+V-101,All unsolved tickets,shared,true,Maya Chen,Support;Billing,status=open,all,id;subject;requester;priority,priority,342,2026-12-05,2026-01-10,2026-12-01
+V-102,Urgent tickets,shared,true,Maya Chen,Support,priority=urgent,all,id;subject;requester;priority,created,57,2026-12-04,2026-01-10,2026-12-01
+V-103,Billing refunds,shared,true,Omar Haddad,Billing,type=refund;group=Billing,all,id;subject;requester;priority,created,23,2026-12-03,2026-02-01,2026-11-28
+V-104,Empty queue,shared,true,Maya Chen,Support,status=pending,all,id;subject;requester,created,0,2026-12-05,2026-03-01,2026-12-01
+V-105,Old VIP queue,shared,true,Maya Chen,Support,priority=urgent;tags=vip,all,id;subject;requester,created,12,2026-05-20,2026-01-15,2026-05-20
+V-106,Never opened view,shared,true,Maya Chen,Support,status=new,all,id;subject;requester,created,8,,2026-04-01,2026-04-01
+V-107,Open tickets copy,shared,true,Maya Chen,Support;Billing,status=open,all,id;subject;requester;priority,priority,342,2026-12-05,2026-06-01,2026-12-01
+V-108,Open tickets by date,shared,true,Maya Chen,Support,status=open,all,id;subject;requester;priority,created,342,2026-12-05,2026-06-02,2026-12-01
+V-109,Support open tickets,shared,true,Omar Haddad,Support,status=open;group=Support,all,id;subject;requester,created,210,2026-12-04,2026-02-10,2026-12-01
+V-110,Open Support tickets,shared,true,Omar Haddad,Support,group=Support;status=open,all,id;subject;requester,created,210,2026-12-04,2026-02-11,2026-12-01
+V-111,Impossible status view,shared,true,Maya Chen,Support,status=open;status=solved,all,id;subject;requester,created,0,2026-12-02,2026-03-05,2026-12-01
+V-112,Deleted group view,shared,true,Maya Chen,Legacy Support,status=open;type=incident,all,id;subject;requester,created,45,2026-12-01,2026-02-20,2026-12-01
+V-113,Old region queue,shared,true,Maya Chen,Support,group=Legacy Support;status=open,all,id;subject;requester,created,30,2026-11-28,2026-02-25,2026-11-28
+V-114,Deleted field view,shared,true,Maya Chen,Support,legacy_region=EMEA;status=open,all,id;subject;requester,created,18,2026-11-20,2026-03-10,2026-11-20
+V-115,No group shared view,shared,true,Maya Chen,,status=pending;priority=high,all,id;subject;requester,created,5,2026-12-05,2026-05-01,2026-12-01
+V-116,Departed owner personal view,personal,true,Alex Rivera,,status=open;priority=low,all,id;subject;requester,created,12,2026-11-15,2026-04-15,2026-11-15
+V-117,Huge catch-all,shared,true,Maya Chen,Support;Billing;Sales,,all,id;subject;requester,created,4520,2026-12-05,2026-01-05,2026-12-01
+V-118,No sort view,shared,true,Maya Chen,Support,type=question,all,id;subject;requester,,64,2026-12-03,2026-05-10,2026-12-01
+V-119,Sorted by updated,shared,true,Maya Chen,Support,type=incident,all,id;subject;requester,updated,88,2026-12-02,2026-05-12,2026-12-01
+V-120,Inactive dead view,shared,false,Maya Chen,Support,status=closed,all,id;subject;requester,created,0,2025-06-01,2026-01-20,2025-06-01
+V-121,Inactive unsorted view,shared,false,Maya Chen,Support,status=solved,all,id;subject;requester,,3,2025-01-01,2026-01-20,2025-01-01
+V-122,Bad count view,shared,true,Maya Chen,Support,status=hold,all,id;subject;requester,created,abc,2026-12-01,2026-06-05,2026-12-01
+V-123,Future date view,shared,true,Maya Chen,Support,type=problem,all,id;subject;requester,created,9,2027-01-15,2026-06-06,2026-12-01
+V-124,Bad type view,public,true,Maya Chen,Support,priority=normal,all,id;subject;requester,created,10,2026-12-01,2026-06-07,2026-12-01
+V-125,Redundant condition view,shared,true,Maya Chen,Support,status=open;status=open,all,id;subject;requester,created,40,2026-11-25,2026-06-08,2026-11-25
+V-126,Any match view,shared,true,Maya Chen,Support,status=open;priority=urgent,any,id;subject;requester,created,150,2026-12-04,2026-06-09,2026-12-01
+V-127,My tickets,personal,true,Maya Chen,,assignee=Maya Chen;status=open,all,id;subject;requester,priority,22,2026-12-05,2026-07-01,2026-12-01
+V-128,Boundary idle exactly 180 days,shared,true,Maya Chen,Support,type=task,all,id;subject;requester,created,7,2026-06-09,2026-06-09,2026-06-09
+V-129,Boundary idle 181 days,shared,true,Maya Chen,Support,status=on-hold,all,id;subject;requester,created,4,2026-06-08,2026-06-08,2026-06-08
+V-130,Boundary 1000 tickets,shared,true,Maya Chen,Support,group=Support,all,id;subject;requester,created,1000,2026-12-05,2026-06-10,2026-12-01
+V-131,Boundary 1001 tickets,shared,true,Maya Chen,Support,group=Billing,all,id;subject;requester,created,1001,2026-12-05,2026-06-10,2026-12-01
+V-132,Malformed row,shared,true,Maya Chen,Support,status=open
+V-133,,shared,true,Maya Chen,Support,status=open,all,id;subject;requester,created,3,2026-12-01,2026-06-11,2026-12-01
+V-101,Duplicate id copy,shared,true,Maya Chen,Support,type=lead,all,id;subject;requester,created,2,2026-12-01,2026-06-12,2026-12-01
